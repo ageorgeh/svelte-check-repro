@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "composite": true,
+    "rootDirs": [".", "./.svelte-kit/types"],
+    "types": ["svelte"],
+    "outDir": "./dist"
+  },
+  "references": [{ "path": "../t/tsconfig.json" }],
+  "include": ["./src/**/*.ts", "./src/**/*.svelte"]
+}
