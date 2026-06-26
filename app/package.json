@@ -1,5 +1,8 @@
 {
   "name": "app",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "t": "workspace:*"
+  }
 }
